@@ -1,0 +1,32 @@
+[
+ {
+  "paper": "2610.41985",
+  "version": "v1",
+  "node": "n00002",
+  "kind": "theorem",
+  "closure_size": 12,
+  "unresolved_internal_count": 0,
+  "external_citation_count": 1,
+  "external_named_reference_count": 0,
+  "definition_gap_count": 0,
+  "unproved_dependency_count": 0,
+  "root_has_proof": false,
+  "cycles": 0,
+  "missing_include_count": 0
+ },
+ {
+  "paper": "2610.41985",
+  "version": "v1",
+  "node": "n00003",
+  "kind": "theorem",
+  "closure_size": 12,
+  "unresolved_internal_count": 0,
+  "external_citation_count": 1,
+  "external_named_reference_count": 0,
+  "definition_gap_count": 0,
+  "unproved_dependency_count": 0,
+  "root_has_proof": false,
+  "cycles": 0,
+  "missing_include_count": 0
+ }
+]

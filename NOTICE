@@ -1,0 +1,66 @@
+First Proof — Problem Solving (research preview)
+Copyright (c) 2026 First Proof Foundation, Inc.
+
+This repository holds a paper decomposer, the prompts and code of an open-weight
+problem-solving pipeline that turns a decomposed result into a checked "prove this"
+task, the judge that grades finished tasks, and sample outputs.
+
+THE GRANTS BELOW COVER ONLY MATERIAL FIRST PROOF PRODUCED OR HOLDS THE RIGHTS TO.
+
+Licensing:
+
+  * Source code authored by First Proof — everything under `decomposition/`,
+    `problem_solving/`, `judge/`, `lib/` and `viewer/` that is a program (`*.py`),
+    including the viewer's embedded JavaScript and CSS — is
+    licensed under the GNU Affero General Public License v3.0 (AGPL-3.0). See the
+    `LICENSE` file.
+
+  * Everything else produced or generated under First Proof's direction — the
+    prompts (`problem_solving/prompts/`, `judge/RUBRIC.md`), the generated
+    statements, reference proofs, repair records and verdicts under
+    `samples/results/`, and all documentation — is licensed under the Creative
+    Commons Attribution-ShareAlike 4.0 International License (CC-BY-SA-4.0). See
+    the `LICENSE-DOCS` file.
+
+  * NOT LICENSED HERE BY FIRST PROOF — text quoted from arXiv papers. The
+    decompositions under `samples/decompositions/` and the files `task.md`,
+    `human_proof.md` and `packet.md` under `samples/results/` quote statements
+    and proofs from the papers below. That text remains the copyright of its
+    authors and is redistributed under each paper's own Creative Commons license,
+    with attribution:
+
+      arXiv:2610.41985v1  Matthew Baker, "Suspense and surprise in matroid bingo"
+                          CC BY 4.0  https://creativecommons.org/licenses/by/4.0/
+      arXiv:2611.00217v1  Luke Pebody, "The Dilate Rollercoaster"
+                          CC BY 4.0  https://creativecommons.org/licenses/by/4.0/
+      arXiv:2611.00435v1  George E. Andrews and Brian Hopkins, "Excedances and
+                          Deficiencies of Integer Partitions"
+                          CC BY 4.0  https://creativecommons.org/licenses/by/4.0/
+      arXiv:2611.00950v1  Zixuan Yang, "The size and structure of graphs with a
+                          unique k-factor"
+                          CC BY 4.0  https://creativecommons.org/licenses/by/4.0/
+      arXiv:2611.05034v1  Andrew D. Lin, "A Short Proof and Generalization of the
+                          Rainbow Cycle Theorem and Improved Bounds for Binary
+                          Even-Query LCCs"
+                          CC BY 4.0  https://creativecommons.org/licenses/by/4.0/
+      arXiv:1409.5888v1   Douglas R. Anderson, "Taylor's formula and integral
+                          inequalities for conformable fractional derivatives"
+                          CC BY 3.0  https://creativecommons.org/licenses/by/3.0/
+
+    Excerpts are unchanged except for layout and extraction into separate
+    statements; the Lin problem packet omits all blocks sourced from two style
+    files of unestablished authorship. No paper source or PDF is included;
+    `papers/README.md` links to them. The offline HTML viewers reproduce the same
+    attributed excerpts and generated outputs under these respective licenses.
+
+Third-party viewer code and fonts:
+
+  * KaTeX 0.16.22, including auto-render and WOFF2 fonts, is licensed under MIT.
+    Copyright (c) 2013-2020 Khan Academy and other contributors.
+    See `viewer/vendor/katex/LICENSE` and `viewer/THIRD-PARTY.md`. Each offline
+    HTML viewer includes the complete MIT license.
+
+The copyright holder for First Proof's own contributions is First Proof
+Foundation, Inc., which retains the sole right to relicense or dual-license them.
+
+Provenance item by item is in `DATA-LICENSE.md`.

@@ -1,0 +1,12 @@
+{
+ "paper": "2611.00435",
+ "version": "v1",
+ "rules": [],
+ "macro_body_nodes_dropped": 0,
+ "nodes": 65,
+ "results": 15,
+ "includes": 8,
+ "source_issues": 0,
+ "seconds": 0.5,
+ "model_calls": 0
+}

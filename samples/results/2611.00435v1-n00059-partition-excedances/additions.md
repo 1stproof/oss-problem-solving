@@ -1,0 +1,4 @@
+1. Added the standing parameter range n>=0 and k>=0 for integers n and k. The original statement gives no domain, while the source defines the excedance count for k>=0 and its table includes n=0.
+2. Added the definitions of a partition and P(n), including the empty partition in P(0). These are necessary to identify the underlying objects and to cover n=0.
+3. Added the definitions of excedance and fixed point. Both are essential to understanding the two sets in the claimed bijection.
+4. Added the definitions of Exc(n,k) and F(n,d). Without them, the original statement does not specify what its two sides denote.
